@@ -1,0 +1,19 @@
+import { useCallback, useEffect, useState } from "react";
+
+export default function useSticky(height = 100) {
+  const [sticky, setSticky] = useState(false);
+
+  const listener = useCallback(() => {
+    if (window.scrollY > height) setSticky(true);
+    else setSticky(false);
+  }, [height]);
+
+  useEffect(() => {
+    if (!window) return;
+
+    window.addEventListener("scroll", listener);
+    return () => window.removeEventListener("scroll", listener);
+  }, [listener]);
+
+  return sticky;
+}
