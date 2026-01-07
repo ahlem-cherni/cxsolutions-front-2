@@ -43,7 +43,7 @@ const pages = [
     id: 21,
     title: "Services",
     children: [
-      { id: 211, title: "Services I", url: "/services-1" },
+      { id: 211, title: "Services I", url: "/services" },
       { id: 212, title: "Services II", url: "/services-2" }
     ]
   },
@@ -51,7 +51,7 @@ const pages = [
     id: 22,
     title: "About",
     children: [
-      { id: 221, title: "About I", url: "/about-1" },
+      { id: 221, title: "About I", url: "/a-propos" },
       { id: 222, title: "About II", url: "/about-2" }
     ]
   },
@@ -70,7 +70,7 @@ const pages = [
     id: 24,
     title: "Contact",
     children: [
-      { id: 241, title: "Contact I", url: "/contact-1" },
+      { id: 241, title: "Contact I", url: "/contact" },
       { id: 242, title: "Contact II", url: "/contact-2" },
       { id: 243, title: "Contact III", url: "/contact-3" }
     ]
@@ -104,7 +104,7 @@ const projectsNavigation = [
     children: [
       { id: 1, title: "Project I", url: "/projects-1" },
       { id: 2, title: "Project II", url: "/projects-2" },
-      { id: 3, title: "Project III", url: "/projects-3" },
+      { id: 3, title: "Project III", url: "/projects" },
       { id: 4, title: "Project VI", url: "/projects-4" }
     ]
   },
@@ -121,12 +121,12 @@ const projectsNavigation = [
 
 const servicesNavigation = [
   { id: 1, url: "/service-1", title: "Service I" },
-  { id: 2, url: "/services-1", title: "Services I" },
+  { id: 2, url: "/services", title: "Services I" },
   { id: 3, url: "/services-2", title: "Services II" }
 ];
 
 const aboutNavigation = [
-  { id: 1, url: "/about-1", title: "About I" },
+  { id: 1, url: "/a-propos", title: "About I" },
   { id: 2, url: "/about-2", title: "About II" }
 ];
 

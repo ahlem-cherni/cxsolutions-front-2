@@ -18,7 +18,7 @@ Author URI:	https://ui-lib.com
   --bs-gray-700: #2f353a;
   --bs-gray-800: #21262c;
   --bs-gray-900: #1e2228;
-  --bs-blue: #3f78e0;
+  --bs-blue: #6e9c2f;
   --bs-sky: #5eb9f0;
   --bs-purple: #747ed1;
   --bs-grape: #605dba;
@@ -37,13 +37,13 @@ Author URI:	https://ui-lib.com
   --bs-light: #fefefe;
   --bs-gray: #f6f7f9;
   --bs-dark: #262b32;
-  --bs-primary: #3f78e0;
+  --bs-primary: #6e9c2f;
   --bs-secondary: #aab0bc;
   --bs-success: #45c4a0;
   --bs-info: #54a8c7;
   --bs-warning: #fab758;
   --bs-danger: #e2626b;
-  --bs-blue-rgb: 63, 120, 224;
+  --bs-blue-rgb: 110, 156, 47;
   --bs-sky-rgb: 94, 185, 240;
   --bs-purple-rgb: 116, 126, 209;
   --bs-grape-rgb: 96, 93, 186;
@@ -62,13 +62,13 @@ Author URI:	https://ui-lib.com
   --bs-light-rgb: 254, 254, 254;
   --bs-gray-rgb: 246, 247, 249;
   --bs-dark-rgb: 38, 43, 50;
-  --bs-primary-rgb: 63, 120, 224;
+  --bs-primary-rgb: 110, 156, 47;
   --bs-secondary-rgb: 170, 176, 188;
   --bs-success-rgb: 69, 196, 160;
   --bs-info-rgb: 84, 168, 199;
   --bs-warning-rgb: 250, 183, 88;
   --bs-danger-rgb: 226, 98, 107;
-  --bs-primary-text-emphasis: rgb(44.1, 84, 156.8);
+  --bs-primary-text-emphasis: rgb(77, 109, 33);
   --bs-secondary-text-emphasis: rgb(119, 123.2, 131.6);
   --bs-success-text-emphasis: rgb(48.3, 137.2, 112);
   --bs-info-text-emphasis: rgb(58.8, 117.6, 139.3);
@@ -76,7 +76,7 @@ Author URI:	https://ui-lib.com
   --bs-danger-text-emphasis: rgb(158.2, 68.6, 74.9);
   --bs-light-text-emphasis: rgb(177.8, 177.8, 177.8);
   --bs-dark-text-emphasis: rgb(26.6, 30.1, 35);
-  --bs-primary-bg-subtle: rgb(236.76, 242.175, 252.055);
+  --bs-primary-bg-subtle: rgb(238, 245, 232);
   --bs-secondary-bg-subtle: rgb(246.925, 247.495, 248.635);
   --bs-success-bg-subtle: rgb(237.33, 249.395, 245.975);
   --bs-info-bg-subtle: rgb(238.755, 246.735, 249.68);
@@ -216,10 +216,10 @@ Author URI:	https://ui-lib.com
   --bs-tertiary-bg-rgb: 254, 254, 254;
   --bs-heading-color: #343f52;
   --bs-link-color: #3f78e0;
-  --bs-link-color-rgb: 63, 120, 224;
+  --bs-link-color-rgb: 110, 156, 47;
   --bs-link-decoration: none;
   --bs-link-hover-color: #3f78e0;
-  --bs-link-hover-color-rgb: 63, 120, 224;
+  --bs-link-hover-color-rgb: 110, 156, 47;
   --bs-code-color: #60697b;
   --bs-highlight-bg: rgb(254, 240.6, 221.6);
   --bs-border-width: 1px;
@@ -239,7 +239,7 @@ Author URI:	https://ui-lib.com
   --bs-box-shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.075);
   --bs-focus-ring-width: 0.25rem;
   --bs-focus-ring-opacity: 0.25;
-  --bs-focus-ring-color: rgba(63, 120, 224, 0.25);
+  --bs-focus-ring-color: rgba(110, 156, 47, 0.25);
   --bs-form-valid-color: #198754;
   --bs-form-valid-border-color: #198754;
   --bs-form-invalid-color: #dc3545;
@@ -4509,19 +4509,19 @@ textarea.form-control-lg {
 
 .btn-primary {
   --bs-btn-color: #fff;
-  --bs-btn-bg: #3f78e0;
-  --bs-btn-border-color: #3f78e0;
+  --bs-btn-bg: rgb(110, 156, 45);
+  --bs-btn-border-color: rgb(110, 156, 45);
   --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: #3f78e0;
-  --bs-btn-hover-border-color: #3f78e0;
+  --bs-btn-hover-bg: rgb(110, 156, 45);
+  --bs-btn-hover-border-color: rgb(110, 156, 45);
   --bs-btn-focus-shadow-rgb: 92, 140, 229;
   --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: #3f78e0;
-  --bs-btn-active-border-color: #3f78e0;
+  --bs-btn-active-bg: rgb(110, 156, 45);
+  --bs-btn-active-border-color: rgb(110, 156, 45);
   --bs-btn-active-shadow: 0rem 0.25rem 0.75rem rgba(30, 34, 40, 0.15);
   --bs-btn-disabled-color: #fff;
-  --bs-btn-disabled-bg: #3f78e0;
-  --bs-btn-disabled-border-color: #3f78e0;
+  --bs-btn-disabled-bg: rgb(110, 156, 45);
+  --bs-btn-disabled-border-color: rgb(110, 156, 45);
 }
 
 .btn-secondary {
@@ -4615,7 +4615,7 @@ textarea.form-control-lg {
   --bs-btn-hover-color: #fff;
   --bs-btn-hover-bg: #3f78e0;
   --bs-btn-hover-border-color: #3f78e0;
-  --bs-btn-focus-shadow-rgb: 63, 120, 224;
+  --bs-btn-focus-shadow-rgb: 110, 156, 47;
   --bs-btn-active-color: #fff;
   --bs-btn-active-bg: #3f78e0;
   --bs-btn-active-border-color: #3f78e0;
@@ -4938,7 +4938,7 @@ textarea.form-control-lg {
   --bs-btn-hover-color: #fff;
   --bs-btn-hover-bg: #3f78e0;
   --bs-btn-hover-border-color: #3f78e0;
-  --bs-btn-focus-shadow-rgb: 63, 120, 224;
+  --bs-btn-focus-shadow-rgb: 110, 156, 47;
   --bs-btn-active-color: #fff;
   --bs-btn-active-bg: #3f78e0;
   --bs-btn-active-border-color: #3f78e0;
@@ -5559,7 +5559,7 @@ textarea.form-control-lg {
 }
 .nav-link:focus-visible {
   outline: 0;
-  box-shadow: 0 0 0 0.25rem rgba(63, 120, 224, 0.25);
+  box-shadow: 0 0 0 0.25rem rgba(110, 156, 47, 0.25);
 }
 .nav-link.disabled, .nav-link:disabled {
   color: var(--bs-nav-link-disabled-color);
@@ -13222,6 +13222,11 @@ textarea.form-control-lg {
 }
 
 .bg-primary {
+  --bs-bg-opacity: 1;
+  background-color: rgb(110, 156, 45) !important;
+}
+
+.bg-primary-rgb {
   --bs-bg-opacity: 1;
   background-color: rgba(var(--bs-primary-rgb), var(--bs-bg-opacity)) !important;
 }
@@ -25346,7 +25351,7 @@ h6, .h6 {
 }
 
 .text-primary {
-  color: var(--bs-primary) !important;
+  color: rgb(110, 156, 45) !important;
 }
 
 .underline {
@@ -25374,7 +25379,7 @@ h6, .h6 {
   }
 }
 .underline.blue:after {
-  background: rgba(63, 120, 224, 0.12);
+  background: rgba(110, 156, 47, 0.12);
 }
 .underline.sky:after {
   background: rgba(94, 185, 240, 0.12);
@@ -25431,7 +25436,7 @@ h6, .h6 {
   background: rgba(38, 43, 50, 0.12);
 }
 .underline.primary:after {
-  background: rgba(63, 120, 224, 0.12);
+  background: rgba(110, 156, 47, 0.12);
 }
 
 .underline-2 {
@@ -30476,12 +30481,12 @@ button:focus {
 }
 
 .btn-primary {
-  --bs-btn-bg: var(--bs-primary);
-  --bs-btn-border-color: var(--bs-primary);
-  --bs-btn-hover-bg: var(--bs-primary);
-  --bs-btn-hover-border-color: var(--bs-primary);
-  --bs-btn-active-bg: var(--bs-primary);
-  --bs-btn-active-border-color: var(--bs-primary);
+  --bs-btn-bg: rgb(110, 156, 45);
+  --bs-btn-border-color: rgb(110, 156, 45);
+  --bs-btn-hover-bg: rgb(110, 156, 45);
+  --bs-btn-hover-border-color: rgb(110, 156, 45);
+  --bs-btn-active-bg: rgb(110, 156, 45);
+  --bs-btn-active-border-color: rgb(110, 156, 45);
 }
 
 .btn-outline-primary {
@@ -34147,7 +34152,7 @@ button.hamburger span {
 }
 
 .progressbar.semi-circle.blue svg path:first-child {
-  stroke: rgba(63, 120, 224, 0.1);
+  stroke: rgba(110, 156, 47, 0.1);
 }
 
 .progressbar.sky svg path:last-child {
@@ -34299,7 +34304,7 @@ button.hamburger span {
 }
 
 .progressbar.semi-circle.primary svg path:first-child {
-  stroke: rgba(63, 120, 224, 0.1);
+  stroke: rgba(110, 156, 47, 0.1);
 }
 
 .progressbar.soft-blue svg path:last-child {
@@ -34307,7 +34312,7 @@ button.hamburger span {
 }
 
 .progressbar.semi-circle.soft-blue svg path:first-child {
-  stroke: rgba(63, 120, 224, 0.1);
+  stroke: rgba(110, 156, 47, 0.1);
 }
 
 .progressbar.soft-sky svg path:last-child {
@@ -34459,7 +34464,7 @@ button.hamburger span {
 }
 
 .progressbar.semi-circle.soft-primary svg path:first-child {
-  stroke: rgba(63, 120, 224, 0.1);
+  stroke: rgba(110, 156, 47, 0.1);
 }
 
 @media (min-width: 576px) {
@@ -40872,7 +40877,7 @@ figure.overlay img {
 }
 
 .itooltip-blue.itooltip-inner {
-  background: rgba(63, 120, 224, 0.9);
+  background: rgba(110, 156, 47, 0.9);
 }
 
 .itooltip-sky.itooltip-inner {
@@ -40944,7 +40949,7 @@ figure.overlay img {
 }
 
 .itooltip-primary.itooltip-inner {
-  background: rgba(63, 120, 224, 0.9);
+  background: rgba(110, 156, 47, 0.9);
 }
 
 .itooltip-secondary.itooltip-inner {
@@ -42989,4 +42994,27 @@ footer.bg-dark.angled.lower-start:after, footer.bg-dark.angled.upper-start:befor
     margin: 0 auto;
     position: relative;
   }
+}
+
+/* Override bg-primary to use custom color */
+.bg-primary {
+  --bs-bg-opacity: 1;
+  background-color: rgb(110, 156, 45) !important;
+}
+
+/* Override text-primary to use custom color */
+.text-primary {
+  color: rgb(110, 156, 45) !important;
+}
+
+/* Override btn-primary to use custom color */
+.btn-primary {
+  --bs-btn-bg: rgb(110, 156, 45) !important;
+  --bs-btn-border-color: rgb(110, 156, 45) !important;
+  --bs-btn-hover-bg: rgb(110, 156, 45) !important;
+  --bs-btn-hover-border-color: rgb(110, 156, 45) !important;
+  --bs-btn-active-bg: rgb(110, 156, 45) !important;
+  --bs-btn-active-border-color: rgb(110, 156, 45) !important;
+  --bs-btn-disabled-bg: rgb(110, 156, 45) !important;
+  --bs-btn-disabled-border-color: rgb(110, 156, 45) !important;
 }

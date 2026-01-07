@@ -34,11 +34,11 @@ export default function Hero2() {
 
         <div className="d-flex justify-content-center justify-content-lg-start">
           <span style={slideInDownAnimate("1200ms")}>
-            <NextLink title="Contactez-nous" href="/contact-1" className="btn btn-lg btn-primary rounded-pill me-2" />
+            <NextLink title="Contactez-nous" href="/contact" className="btn btn-lg btn-primary rounded-pill me-2" />
           </span>
 
           <span style={slideInDownAnimate("1500ms")}>
-            <NextLink title="À propos" href="/about-1" className="btn btn-lg btn-outline-primary rounded-pill" />
+            <NextLink title="À propos" href="/a-propos" className="btn btn-lg btn-outline-primary rounded-pill" />
           </span>
         </div>
       </div>

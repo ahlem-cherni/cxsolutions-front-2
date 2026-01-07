@@ -83,11 +83,11 @@ export default function Navbar2({
                   </li>
 
                   <li className="nav-item">
-                    <NextLink href="/about-1" title="À propos" className="nav-link" />
+                    <NextLink href="/a-propos" title="À propos" className="nav-link" />
                   </li>
 
                   <li className="nav-item">
-                    <NextLink href="/services-1" title="Services" className="nav-link" />
+                    <NextLink href="/services" title="Services" className="nav-link" />
                   </li>
 
                   <PagesNavItem />

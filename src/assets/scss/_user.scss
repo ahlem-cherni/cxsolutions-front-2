@@ -1,1 +1,35 @@
-// Use this to write your custom SCSS
+
+.bg-primary {
+  --bs-bg-opacity: 1;
+  background-color: rgb(110 156 45) !important;
+}
+
+.btn-primary {
+    --bs-btn-bg: rgb(110 156 45) !important;
+    --bs-btn-border-color: rgb(110 156 45) !important;
+    --bs-btn-hover-bg: rgb(110 156 45) !important;
+    --bs-btn-hover-border-color:rgb(110 156 45) !important;
+    --bs-btn-active-bg: rgb(110 156 45) !important;
+    --bs-btn-active-border-color:rgb(110 156 45) !important;
+}
+
+
+.btn-outline-primary {
+    --bs-btn-color: rgb(110 156 45) !important;
+    --bs-btn-border-color: rgb(110 156 45) !important;
+    --bs-btn-hover-bg: rgb(110 156 45) !important;
+    --bs-btn-hover-border-color: rgb(110 156 45) !important;
+    --bs-btn-active-bg: rgb(110 156 45) !important;
+    --bs-btn-active-border-color: rgb(110 156 45) !important;
+    --bs-btn-disabled-color: rgb(110 156 45) !important;
+    --bs-btn-disabled-border-color: rgb(110 156 45) !important;
+}
+
+.text-primary {
+    color: #6e9c2d !important;
+}
+
+.text-purple {
+    --bs-text-opacity: 1;
+    color: #7cb798 !important
+}

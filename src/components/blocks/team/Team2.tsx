@@ -27,7 +27,7 @@ export default function Team2() {
           Notre équipe expérimentée est prête à vous accompagner dans tous vos projets. Nous mettons notre expertise à votre service pour garantir des résultats de qualité.
         </p>
 
-        <NextLink title="Voir tous les membres" href="/about-1" className="btn btn-primary rounded-pill mt-3" />
+        <NextLink title="Voir tous les membres" href="/a-propos" className="btn btn-primary rounded-pill mt-3" />
       </div>
 
       <div className="col-lg-8">

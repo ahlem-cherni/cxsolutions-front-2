@@ -18,7 +18,7 @@ const productColors = [
   { value: '#fab758', id: 'color-1' },
   { value: '#e2626b', id: 'color-2' },
   { value: '#7cb798', id: 'color-3' },
-  { value: '#3f78e0', id: 'color-4' },
+  { value: '#6e9c2f', id: 'color-4' },
   { value: '#a07cc5', id: 'color-5' }
 ];
 

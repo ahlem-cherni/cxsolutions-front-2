@@ -8,15 +8,15 @@ export default function Navigation() {
       </li>
 
       <li className="nav-item">
-        <NextLink href="/about-1" title="À propos" className="nav-link" />
+        <NextLink href="/a-propos" title="À propos" className="nav-link" />
       </li>
 
       <li className="nav-item">
-        <NextLink href="/services-1" title="Services" className="nav-link" />
+        <NextLink href="/services" title="Services" className="nav-link" />
       </li>
 
       <li className="nav-item">
-        <NextLink href="/projects-3" title="Projets" className="nav-link" />
+        <NextLink href="/projects" title="Projets" className="nav-link" />
       </li>
 
       <li className="nav-item">
@@ -24,7 +24,7 @@ export default function Navigation() {
       </li>
 
       <li className="nav-item">
-        <NextLink href="/contact-1" title="Contact" className="nav-link" />
+        <NextLink href="/contact" title="Contact" className="nav-link" />
       </li>
     </ul>
   );

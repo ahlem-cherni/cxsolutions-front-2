@@ -1,10 +1,10 @@
 const footerNav = [
   { title: 'Accueil', url: '/' },
-  { title: 'À propos', url: '/about-1' },
-  { title: 'Services', url: '/services-1' },
-  { title: 'Projets', url: '/projects-3' },
+  { title: 'À propos', url: '/a-propos' },
+  { title: 'Services', url: '/services' },
+  { title: 'Projets', url: '/projects' },
   { title: 'Blog', url: '/blog' },
-  { title: 'Contact', url: '/contact-1' }
+  { title: 'Contact', url: '/contact' }
 ];
 
 export const helps = [

@@ -36,7 +36,7 @@ const navigations = [
         url: null,
         title: 'Services',
         children: [
-          { id: 211, title: 'Services I', url: '/services-1' },
+          { id: 211, title: 'Services I', url: '/services' },
           { id: 212, title: 'Services II', url: '/services-2' }
         ]
       },
@@ -45,7 +45,7 @@ const navigations = [
         url: null,
         title: 'About',
         children: [
-          { id: 221, title: 'About I', url: '/about-1' },
+          { id: 221, title: 'About I', url: '/a-propos' },
           { id: 222, title: 'About II', url: '/about-2' }
         ]
       },
@@ -66,7 +66,7 @@ const navigations = [
         url: null,
         title: 'Contact',
         children: [
-          { id: 241, title: 'Contact I', url: '/contact-1' },
+          { id: 241, title: 'Contact I', url: '/contact' },
           { id: 242, title: 'Contact II', url: '/contact-2' },
           { id: 243, title: 'Contact III', url: '/contact-3' }
         ]
@@ -107,7 +107,7 @@ const navigations = [
         child: [
           { id: 31, title: 'Project I', url: '/projects-1' },
           { id: 32, title: 'Project II', url: '/projects-2' },
-          { id: 33, title: 'Project III', url: '/projects-3' },
+          { id: 33, title: 'Project III', url: '/projects' },
           { id: 34, title: 'Project IV', url: '/projects-4' }
         ]
       },
